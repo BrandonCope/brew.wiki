@@ -25,6 +25,8 @@
 | city | string | not null |
 | state | string | not null |
 | zipcode | integer| not null |
+| phoneNumber | integer | not null |
+| email | string| not null |
 | host_id | integer | not null, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
