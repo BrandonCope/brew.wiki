@@ -67,7 +67,7 @@ On the modal, there will be a link that brings me to the login form, or sign up 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Review/rating
 
-## Post review/rating on am brewery page
+## Post review/rating on a brewery page
 
  - As a logged in user, I would like to leave a review on a breweries page.
 
@@ -101,5 +101,18 @@ On the modal, there will be a link that brings me to the login form, or sign up 
  - The confirm modal will ask me if I want to delete, along with buttons that confirm delete, or cancel.
  - If I confirm the delete, my specified review/rating will be deleted, and dynamically removed from the feed.
  - If I click cancel or click outside of the modal, the modal closes and the review/rating is not deleted.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Search
+
+## Search for breweries
+
+ - As a logged in user, I would like to search for breweries by name or city.
+
+### Acceptance Criteria:
+ - I should see a search bar that I can input my search into.
+ - searches should take me to a list of possible search findings.
+
+
 
  
