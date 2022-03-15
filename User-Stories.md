@@ -56,7 +56,7 @@ On the modal, there will be a link that brings me to the login form, or sign up 
  - It will have the same error handling as posting a brewery.
  - If you no longer want to edit you will click outside of the modal to cancel.
 
-## Delete Image/Post
+## Delete Brewery
  - As a user I want to be able to delete a Brewery I have made in case I decide to close my business or just no longer want to host on Brew.
 
 ### Acceptance Criteria:
@@ -74,14 +74,14 @@ On the modal, there will be a link that brings me to the login form, or sign up 
 ### Acceptance Criteria:
  - When clicking the leave a review button from the brewery detail page, I will be given a modal that will have rating input, a text field, and a button to submit
 
-## Read reviews on a brewery
+## Read review/rating on a brewery
  - As a logged-in user, I would like to be able to view the reviews/ratings that people leave on my brewery and other users’ breweries, so that I can see their reactions and opinions.
 
 ### Acceptance Criteria:
 
  - Underneath a breweries details, there is a section for reviews, where I can read the reviews/ratings left by other users.
 
-## Edit reviews on a brewery
+## Edit review/rating on a brewery
 
  - As a registered and logged-in user, I want to be able to edit a review that I previously created, so that I can correct any mistakes, clarify what I wrote, or changes in opinion.
 
@@ -91,15 +91,15 @@ On the modal, there will be a link that brings me to the login form, or sign up 
  - When I click the edit button, a modal form will appear, prepopulated with the text of my review and rating.
  - I can edit the content of my review/rating and click submit to update it.
 
-## Delete review on a brewery
+## Delete review/rating on a brewery
 
  - As a logged in user, I would like to delete reviews that I have posted.
 
 ### Acceptance Criteria:
- - I can see a delete button that is clearly associated with my posted comment.
+ - I can see a delete button that is clearly associated with my posted review/rating.
  - When I click the button to delete, I should be prompted with a modal form to confirm I want to delete.
  - The confirm modal will ask me if I want to delete, along with buttons that confirm delete, or cancel.
- - If I confirm the delete, my specified comment will be deleted, and dynamically removed from the feed.
- - If I click cancel or click outside of the modal, the modal closes and the comment is not deleted.
+ - If I confirm the delete, my specified review/rating will be deleted, and dynamically removed from the feed.
+ - If I click cancel or click outside of the modal, the modal closes and the review/rating is not deleted.
 
  
