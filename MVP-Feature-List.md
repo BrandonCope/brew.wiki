@@ -29,3 +29,8 @@ MVP - Feature List for Brew
 
  - Logged-out Users can:
    - read other users reviews/rating
+
+### 4. Search
+- Logged-in/Logged-out Users can:
+   - search for breweries by name or city
+
