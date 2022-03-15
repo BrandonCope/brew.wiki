@@ -14,11 +14,15 @@ List of user stories for each MVP
 
 ## [Database Schema](https://github.com/BrandonCope/brew/wiki/Database-Schema)
 
-Schema of how our PostgreSQL database will be set up
+Schema of how PostgreSQL database will be set up
 
 ## [API Documentation](https://github.com/BrandonCope/brew/wiki/API-Documentation)
 
-API routes that will be used by our backend server
+Wireframe of how pages will layout.
+
+## [API Documentation](https://github.com/BrandonCope/brew/wiki/Wireframe)
+
+API routes that will be used by the backend server
 
 ## [Frontend Routes](https://github.com/BrandonCope/brew/wiki/Frontend-Routes)
 
@@ -26,4 +30,4 @@ Frontend Routes that the client can access while interacting with Brew app
 
 ## [Redux State Shape](https://github.com/BrandonCope/Brew/wiki/Redux-State-Shape)
 
-Petsagrams's redux state shape for our react frontend
+Brew's redux state shape for our react frontend
