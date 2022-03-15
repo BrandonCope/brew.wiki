@@ -16,11 +16,11 @@ List of user stories for each MVP
 
 Schema of how PostgreSQL database will be set up
 
-## [API Documentation](https://github.com/BrandonCope/brew/wiki/API-Documentation)
+## [API Documentation](https://github.com/BrandonCope/brew/wiki/Wireframe)
 
 Wireframe of how pages will layout.
 
-## [API Documentation](https://github.com/BrandonCope/brew/wiki/Wireframe)
+## [API Documentation](https://github.com/BrandonCope/brew/wiki/API-Documentation)
 
 API routes that will be used by the backend server
 
