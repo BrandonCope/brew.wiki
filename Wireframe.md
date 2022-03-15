@@ -8,9 +8,19 @@
 
 ## My Hosted Brewers List
 
-![image](https://user-images.githubusercontent.com/69406415/158419681-c5646f1b-9d19-4ce4-ae9c-fbc200d30b63.png)
+![image](https://user-images.githubusercontent.com/69406415/158423245-27b6346e-2bff-47e0-aa52-9d7f9afc5164.png)
 
 ## Brewery Detail/Review Page
 
 ![image](https://user-images.githubusercontent.com/69406415/158419856-31591eb0-0c09-4655-81e7-fc16d3b6b53a.png)
+
+## Host/Edit Brewery Form
+
+![image](https://user-images.githubusercontent.com/69406415/158420120-fbbca518-96ab-4a23-a8f1-c831c743eeac.png)
+
+## Create/Edit Review Form
+
+![image](https://user-images.githubusercontent.com/69406415/158420288-45d4d179-103f-45b6-8952-b51981d5b745.png)
+
+
 
