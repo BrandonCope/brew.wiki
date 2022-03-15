@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/69406415/158419341-6f2130bb-ea55-44b4-b9d4-4e31e2e2d048.png)
 
-## My Hosted Brewers List
+## My Hosted Breweries List
 
 ![image](https://user-images.githubusercontent.com/69406415/158423245-27b6346e-2bff-47e0-aa52-9d7f9afc5164.png)
 
