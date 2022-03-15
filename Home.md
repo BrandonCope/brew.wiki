@@ -30,4 +30,4 @@ Frontend Routes that the client can access while interacting with Brew app
 
 ## [Redux State Shape](https://github.com/BrandonCope/Brew/wiki/Redux-State-Shape)
 
-Brew's redux state shape for our react frontend
+Brew's redux state shape for react frontend
