@@ -25,7 +25,6 @@
 | city | string | not null |
 | state | string | not null |
 | zipcode | integer| not null |
-| brewery_id | integer | not null, foreign key|
 | host_id | integer | not null, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
