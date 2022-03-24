@@ -11,22 +11,6 @@
  - GET “/search”
  - GET “/brews/new”
  - GET “/profiles/reviews"
-	 
-### Landing page(not logged in)
- - “/”
-   - GET “/”
-   - GET “/sign-up”
-   - GET “/login”
-   - GET “/brews/:id”
-   - GET “/search”
-
-### Landing page(logged in)
- - “/”
- - GET “/”
- - GET “/search”
- - GET “/brews/:id”
- - GET “/brews/new”
- - GET “/profiles/reviews"
 
 ### Signup
  - “/sign-up”
@@ -37,12 +21,30 @@
  - “/login”
    - GET “/”
    - GET “/sign-up”
+	 
+### Landing page
+ - “/”
+   - GET “/brews/:id”
 
 
-### Profile Page Nav
+### Brewery Page
+ - “/brew/:id”
+   - GET “/”
+   - GET “/brews/:id/images”
+
+### Image All Page
+ - “/brew/:id/images”
+   - GET “/”
+   - GET “/brews/:id”
+
+### Profile Page Nav(must be logged in)
    - GET “/profiles/reviews”
    - GET “/profiles/images”
    - GET “/profiles/brews”
+
+### Search Page
+ - “/search”
+   - GET “/brews/:id”
 
 ### 404 Page
  - “/404-notfound”
