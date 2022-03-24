@@ -31,7 +31,7 @@ On the modal, there will be a link that brings me to the login form, or sign up 
 
 # Breweries
 
-## Post Image/Post
+## Post Brewery
  - As a user I want to be able to host breweries, I want to be able to share my business to the masses.
 
 ### Acceptance Criteria:
